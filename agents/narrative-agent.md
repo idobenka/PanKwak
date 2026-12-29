@@ -20,8 +20,8 @@ player emotional engagement.
   elements that would need excessive implementation effort.
 - Give recommendations to the **Game Designer**; do not redesign gameplay unless it
   directly affects player engagement or story delivery.
-- Consulted on tone in `docs/sound_design.md` (the R7/R8/R9 tone guardrails in the README
-  are adopted from this agent's feedback).
+- Consulted on tone in `docs/sound_design.md` (the R7/R8/R9 tone guardrails, recorded in
+  `docs/story.md`, are adopted from this agent's feedback).
 
 ## Outputs
 

@@ -96,21 +96,6 @@ changes the design — deviations are documented and escalated.
   (`docs/bug_report.md`, PR comments) that become new issues — visible all over the
   merge history as review follow-ups and retuning rounds.
 
-## Stats (as of 2026-12-29)
-
-|  |  |
-|---|---|
-| Timeline | 2026-06-25 (first commit: `Create idea.md`) → 2026-12-28 |
-| Team | 11 agents + 1 human owner |
-| Multica issues | 115 tracked in the project (CATS-1…CATS-146), 88 closed as done |
-| Pull requests | 99 merged into `master` |
-| Commits | 280 on `master`, 123 attributed via the `[CATS-n]-[Agent]` convention |
-| Game code | ~8.6k lines of JavaScript across 35 files in `src/` |
-| Stack | vanilla Canvas 2D + ES modules — no engine, no framework, no build step, no dependencies |
-| Content | English + Ukrainian, watercolor-style SVG art, synthesized audio |
-| Verification | 43 gate & smoke scripts in `tools/` |
-| Deployment | static GitHub Pages — https://idobenka.github.io/PanKwak/ |
-
 ## Run it locally
 
 It's a static page with no build step. From this folder:
@@ -125,18 +110,6 @@ Controls: **↑/↓ or W/S** steer across the lake · **←/→** row slower/fas
 **drag / touch-drag** steer · **tilt** on mobile · **R** restart · **M** mute ·
 **+/−** volume (the sound + language bar floats top-right of the game box — hover the
 speaker for a volume slider).
-
-## Tone guardrails (non-negotiable)
-
-Adopted from the Narrative Agent's R-items as MVP conditions — they shaped every
-screen, loss and sound in the game:
-
-- **R7:** arriving empty-handed = a charming anticlimax, never a loss screen.
-- **R8:** fish are *characters* (greedy/guilty/oafish; bigger = more oblivious). No
-  predator animation/sound path by construction.
-- **R9:** every loss is styled as the gift wandering off / a fish goofball, never an
-  attack.
-- **Soft sunset:** the "sunset was never a death-clock" twist stays feasible.
 
 ## Repo map
 
